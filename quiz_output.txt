@@ -1,0 +1,67 @@
+```json
+[
+  {
+    "question": "What is the primary driver of current climate change?",
+    "answers": [
+      { "text": "Natural weather patterns", "correct": false },
+      { "text": "Human activities", "correct": true },
+      { "text": "Solar flares", "correct": false },
+      { "text": "Volcanic eruptions", "correct": false }
+    ]
+  },
+  {
+    "question": "Which of the following is a greenhouse gas?",
+    "answers": [
+      { "text": "Nitrogen", "correct": false },
+      { "text": "Oxygen", "correct": false },
+      { "text": "Carbon dioxide", "correct": true },
+      { "text": "Hydrogen", "correct": false }
+    ]
+  },
+  {
+    "question": "What is the greenhouse effect?",
+    "answers": [
+      { "text": "The cooling of the Earth's surface due to pollution", "correct": false },
+      { "text": "A natural process that warms the Earth's surface", "correct": true },
+      { "text": "The process of plants absorbing carbon dioxide", "correct": false },
+      { "text": "The depletion of the ozone layer", "correct": false }
+    ]
+  },
+  {
+    "question": "How does deforestation contribute to climate change?",
+    "answers": [
+      { "text": "By increasing the amount of oxygen in the atmosphere", "correct": false },
+      { "text": "By releasing stored carbon dioxide into the atmosphere", "correct": true },
+      { "text": "By cooling the Earth's surface", "correct": false },
+      { "text": "By reducing the amount of rainfall", "correct": false }
+    ]
+  },
+  {
+    "question": "Which of the following is an effect of climate change?",
+    "answers": [
+      { "text": "Decreasing sea levels", "correct": false },
+      { "text": "Ocean acidification", "correct": true },
+      { "text": "Decreasing global temperatures", "correct": false },
+      { "text": "Increased biodiversity", "correct": false }
+    ]
+  },
+  {
+    "question": "What is the difference between weather and climate?",
+    "answers": [
+      { "text": "Weather is long-term, while climate is short-term", "correct": false },
+      { "text": "Weather refers to daily conditions, while climate is the long-term average", "correct": true },
+      { "text": "Weather includes only temperature, while climate includes temperature and rainfall", "correct": false },
+      { "text": "There is no difference between weather and climate", "correct": false }
+    ]
+  },
+  {
+    "question": "What is meant by 'Earth's Fever' in the context of climate change?",
+    "answers": [
+      { "text": "A seasonal increase in pollen count", "correct": false },
+      { "text": "The increasing average temperature of the planet", "correct": true },
+      { "text": "The cycle of volcanic eruptions", "correct": false },
+      { "text": "A metaphor for deforestation", "correct": false }
+    ]
+  }
+]
+```

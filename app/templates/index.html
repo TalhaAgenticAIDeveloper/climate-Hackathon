@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/styles.css">
+  <title>Climate Change Learning Module</title>
+</head>
+<body>
+  
+<div class="container">
+    <h1>🌍 Climate Change Learning Module</h1>
+
+    
+    <label for="topic">Select Topic:</label>
+    <select id="topic">
+        {% for t in topics %}
+        <option value="{{ t }}">{{ t }}</option>
+        {% endfor %}
+    </select>
+
+    
+    <label for="level">Learning Level:</label>
+    <select id="level">
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+    </select>
+
+   
+    <div class="buttons">
+        <button id="generateBtn">Generate Lecture</button>
+    </div>
+
+    
+    <div id="loader" style="display:none;">⏳ Generating lecture, please wait...</div>
+
+   
+    <div id="lectureSection" style="display:none;">
+        <h2>Lecture:</h2>
+        <p id="lectureText"></p>
+
+        <h3>Examples:</h3>
+        <ul id="examplesList"></ul>
+    </div>
+
+
+    <div id="feedbackSection" style="display:none;">
+        <label for="feedback">Didn't understand something? (optional)</label>
+        <input type="text" id="feedback" placeholder="Type your question here...">
+
+        <div class="buttons">
+            <button id="askAgainBtn">Ask Again (Explain More)</button>
+            <button id="nextQuizBtn">➡️ Next: Take Quiz</button>
+        </div>
+    </div>
+
+    <div id="quiz" style="display:none;">
+    <h2 id="question">Question will appear here</h2>
+    <div id="answer-buttons"></div>
+    <button id="next-btn">Next</button>
+</div>
+
+</div>
+
+<script src="/static/main.js"></script>
+</body>
+</html> 
+
+
+
+
+<!---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/styles.css">
+  <title>Climate Change Learning Module</title>
+</head>
+<body>
+  
+<div class="container">
+    <h1>🌍 Climate Change Learning Module</h1>
+
+    Topic Selection 
+    <label for="topic">Select Topic:</label>
+    <select id="topic">
+        {% for t in topics %}
+        <option value="{{ t }}">{{ t }}</option>
+        {% endfor %}
+    </select>
+ Level Selection 
+    <label for="level">Learning Level:</label>
+    <select id="level">
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+    </select>
+
+    Generate Button 
+    <div class="buttons">
+        <button id="generateBtn">Generate Lecture</button>
+    </div>
+
+     Loader 
+    <div id="loader" style="display:none;">⏳ Generating lecture, please wait...</div>
+
+     Lecture & Examples 
+    <div id="lectureSection" style="display:none;">
+        <h2>Lecture:</h2>
+        <p id="lectureText"></p>
+
+        <h3>Examples:</h3>
+        <ul id="examplesList"></ul>
+    </div>
+
+     Feedback & Quiz 
+    <div id="feedbackSection" style="display:none;">
+        <label for="feedback">Didn't understand something? (optional)</label>
+        <input type="text" id="feedback" placeholder="Type your question here...">
+
+        <div class="buttons">
+            <button id="askAgainBtn">Ask Again (Explain More)</button>
+            <button id="nextQuizBtn">➡️ Next: Take Quiz</button>
+        </div>
+    </div>
+
+     Quiz Section 
+    <div id="quiz">
+            <h2 id="question">Question Goes Here</h2>
+            <div id="answer-buttons">
+                <button class="btn">Answer 1</button>
+                <button class="btn">Answer 2</button>
+                <button class="btn">Answer 3</button>
+                <button class="btn">Answer 4</button>
+            </div>
+            <button id="next-btn">Next</button>
+        </div>
+</div>
+
+<script src="/static/main.js"></script>
+</body>
+</html>
+
+
+-->

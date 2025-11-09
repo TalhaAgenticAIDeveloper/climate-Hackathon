@@ -1,0 +1,32 @@
+# === Core AI + Agents Framework ===
+crewai
+langchain
+google-generativeai
+
+# === Backend & API Handling ===
+fastapi
+uvicorn
+requests
+python-dotenv
+
+# === Data Handling ===
+pandas
+numpy
+
+# === Voice Features (for chatbot / TTS / STT) ===
+SpeechRecognition
+gTTS
+pydub
+flask
+
+
+
+
+# === Optional: Frontend Communication ===
+streamlit       # (if you build simple UI)
+jinja2          # (for HTML templating if using FastAPI + templates)
+
+
+
+langchain_community
+crewai[google-genai]
